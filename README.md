@@ -164,7 +164,7 @@ Everything profiled for Digital Ocean is published on APIs.io rather than in thi
 - [Digital Ocean VPC Routes [Public Preview] API](https://apis.io/apis/digital-ocean/digital-ocean-vpc-routes-public-preview-api/) — Routes control how traffic from resources in VPC subnets reaches destination networks. VPC-scoped routes are read-only, while customer-managed static routes…
 - [Digital Ocean VPC Subnets [Public Preview] API](https://apis.io/apis/digital-ocean/digital-ocean-vpc-subnets-public-preview-api/) — VPC subnets divide a VPC network into isolated IP ranges. You can create, retrieve, rename, list, and delete subnets within a VPC.
 - [Digital Ocean Blockstorage API](https://apis.io/apis/digital-ocean/digital-ocean-blockstorage-api/) — DigitalOcean Block Storage Volumes provide expanded storage capacity for your Droplets and can be moved between Droplets within a specific region. Volumes…
-- [Digital Ocean Chat Completions API](https://apis.io/apis/digital-ocean/digital-ocean-chat-completions-api/) — The Chat Completions API from Digital Ocean, for chat completions.
+- [Digital Ocean Chat Completions API](https://apis.io/apis/digital-ocean/digital-ocean-chat-completions-api/) — The Chat Completions API from Digital Ocean — 2 operation(s) for chat completions.
 
 ### Published properties
 
@@ -181,6 +181,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Digital Ocean Agentic Access](https://apis.io/agentic-access/digital-ocean/digital-ocean-agentic-access/)
+
+#### JSON Schema (112)
+
+The data models the API reads and writes.
+
+- [agent_manifest](https://apis.io/schemas/digital-ocean/digital-ocean-agent-manifest/)
+- [apiCreateAgentInputPublic](https://apis.io/schemas/digital-ocean/digital-ocean-api-create-agent-input-public/)
+- [apiCreateKnowledgeBaseInputPublic](https://apis.io/schemas/digital-ocean/digital-ocean-api-create-knowledge-base-input-public/)
+- [apiCreateModelEvaluationRunInputPublic](https://apis.io/schemas/digital-ocean/digital-ocean-api-create-model-evaluation-run-input-public/)
+- [apiListModelCatalogOutput](https://apis.io/schemas/digital-ocean/digital-ocean-api-list-model-catalog-output/)
+- [apiListModelCatalogV2Output](https://apis.io/schemas/digital-ocean/digital-ocean-api-list-model-catalog-v2-output/)
+- [apiUpdateAgentInputPublic](https://apis.io/schemas/digital-ocean/digital-ocean-api-update-agent-input-public/)
+- [approval_decision_response](https://apis.io/schemas/digital-ocean/digital-ocean-approval-decision-response/)
+- [async_invoke_request](https://apis.io/schemas/digital-ocean/digital-ocean-async-invoke-request/)
+- [autoscale_pool_create](https://apis.io/schemas/digital-ocean/digital-ocean-autoscale-pool-create/)
+- [batch](https://apis.io/schemas/digital-ocean/digital-ocean-batch/)
+- [batch_create_request](https://apis.io/schemas/digital-ocean/digital-ocean-batch-create-request/)
+- [BatchFileCreateRequest](https://apis.io/schemas/digital-ocean/digital-ocean-batch-file-create-request/)
+- [batch_file_create_response](https://apis.io/schemas/digital-ocean/digital-ocean-batch-file-create-response/)
+- [BatchListResponse](https://apis.io/schemas/digital-ocean/digital-ocean-batch-list-response/)
+- [BatchResultsResponse](https://apis.io/schemas/digital-ocean/digital-ocean-batch-results-response/)
+- [cdn_endpoint](https://apis.io/schemas/digital-ocean/digital-ocean-cdn-endpoint/)
+- [chat_completion_chunk](https://apis.io/schemas/digital-ocean/digital-ocean-chat-completion-chunk/)
+- [chat_completion_request](https://apis.io/schemas/digital-ocean/digital-ocean-chat-completion-request/)
+- [chat_completion_response](https://apis.io/schemas/digital-ocean/digital-ocean-chat-completion-response/)
+- [create_response_request](https://apis.io/schemas/digital-ocean/digital-ocean-create-response-request/)
+- [create_response_response](https://apis.io/schemas/digital-ocean/digital-ocean-create-response-response/)
+- [create_response_stream_response](https://apis.io/schemas/digital-ocean/digital-ocean-create-response-stream-response/)
+- [create_session_config_request](https://apis.io/schemas/digital-ocean/digital-ocean-create-session-config-request/)
+- [create_workspace_request](https://apis.io/schemas/digital-ocean/digital-ocean-create-workspace-request/)
+- …and 87 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Digital Ocean Context](https://apis.io/jsonld/digital-ocean/digital-ocean-context/)
 
 #### Collections (37)
 
